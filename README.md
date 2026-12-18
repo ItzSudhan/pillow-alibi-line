@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/ItzSudhan/pillow-alibi-line/rank.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/ItzSudhan/pillow-alibi-line/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
-A pillow's one-line alibi for making its owner late, delivered in the pillow's own literal-minded voice. `main.py` (Python 3, standard library only) writes the line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+A pillow's one-line alibi for making its owner late: you sleep-talked a murder mystery, and the pillow wants to know who did it. `main.py` (Python 3, standard library only) writes the line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
 
 ## Run it
 

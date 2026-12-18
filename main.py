@@ -1,7 +1,7 @@
 """Write a pillow's one-line alibi for making its owner late to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "Late? You sleep-talked a murder mystery into me all night. I wasn't letting your head up before you named the killer."
+ENTRY = "Late? You sleep-talked a whole murder mystery into me last night. Nobody leaves this bed until the killer is named."
 
 
 def main():
