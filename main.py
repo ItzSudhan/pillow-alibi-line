@@ -1,7 +1,7 @@
 """Write a pillow's one-line alibi for making its owner late to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "Look, my tag says DO NOT REMOVE under penalty of law. I assumed it meant your head."
+ENTRY = "Late? You sleep-talked a murder mystery into me all night. I wasn't letting your head up before you named the killer."
 
 
 def main():
